@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Spreadsheets"
+  short_description: "Prepare research data and publication-ready tables"
+  default_prompt: "Use $scientific-spreadsheets to prepare a research workbook and verify replicate counts, summary statistics and table formatting."
