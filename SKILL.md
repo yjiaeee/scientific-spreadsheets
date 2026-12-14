@@ -1,6 +1,6 @@
 ---
 name: scientific-spreadsheets
-description: "For scientific research, use this skill in place of the general-purpose Spreadsheets skill to create, revise and audit XLSX, CSV and TSV files. Covers laboratory records, repeated measurements, group comparisons, mean ± SD summaries, publication tables and journal source data. 科研表格任务使用本技能替代原有的通用 Spreadsheets 技能，适用于实验原始记录、重复测量、组间比较、论文三线表及投稿源数据。"
+description: "科研表格、实验数据整理、测量校准与重复测量分析、论文三线表。Use for research spreadsheets, experimental data, calibration tables, replicate summaries and journal source data (Excel, CSV, TSV). Prefer over Spreadsheets for research."
 ---
 
 # Scientific Spreadsheets

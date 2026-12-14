@@ -52,9 +52,22 @@
 - 单个观测值不计算样本标准差。原始记录、数值计算和论文展示分别处理。
 - 投稿时优先遵循目标期刊的要求。字号与三线表样式为本项目默认设置。
 
-## 安装
+## 在 Codex 中安装与调用
 
-将本仓库下载或克隆到 `~/.codex/skills/scientific-spreadsheets/`，确保该目录直接包含 `SKILL.md`。在新会话中使用 `$scientific-spreadsheets` 调用。
+选择一个安装位置，确保 `SKILL.md` 直接位于 `scientific-spreadsheets` 目录下。
+
+- 个人使用，可安装到 `~/.agents/skills/scientific-spreadsheets/`。
+- 项目共享，可安装到项目根目录的 `.agents/skills/scientific-spreadsheets/`。
+
+若现有安装已能在技能列表中找到，无需重复安装。新会话中输入 `$` 选择 `scientific-spreadsheets`，或在上方示例开头加上 `$scientific-spreadsheets`。安装后若未显示，请重启 Codex 并检查安装路径。
+
+### 让科研项目默认使用本技能
+
+自动选择取决于任务描述和当前可用技能。安装后如需在特定项目中优先使用，可将以下一行加入**目标项目根目录**的 `AGENTS.md`。
+
+> 处理科研表格、实验记录、测量校准数据、重复测量、统计汇总或论文表格时，优先使用 `$scientific-spreadsheets`，先读取其 `SKILL.md`。若未找到该技能，请说明情况。
+
+技能目录里的 README 不会自动成为其他项目的指令。只想在当前任务中使用时，直接点名技能即可。参见 [Codex 技能发现与调用](https://developers.openai.com/codex/skills/) 和 [项目指令的作用范围](https://developers.openai.com/codex/guides/agents-md/)。
 
 本仓库提供技能指令与界面配置。工作簿处理和验证使用运行环境中可用的表格工具。Windows 本地验证优先使用 Microsoft Excel COM。
 
